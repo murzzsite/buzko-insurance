@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /buzko-insurance/blog/preview/
+
+Sitemap: https://murzzsite.github.io/buzko-insurance/sitemap.xml

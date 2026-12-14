@@ -1,0 +1,40 @@
+{
+  "siteName": "Автополис",
+  "siteUrl": "https://murzzsite.github.io/buzko-insurance",
+  "lang": "ru",
+  "repo": "murzzsite/buzko-insurance",
+  "ref": "XNHEYW75X5",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "О КАСКО, ОСАГО и страховании имущества простыми словами",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Автополис",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Нужен расчёт?",
+  "ctaText": "Опишите автомобиль или объект. Расчёт и подбор условий бесплатны и ни к чему не обязывают.",
+  "ctaButton": "Оставить заявку",
+  "ctaUrl": "/#form",
+  "disclaimer": "Статья носит информационный характер. Стоимость и условия страхования зависят от страховой компании и объекта и фиксируются в договоре и правилах страхования.",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "6162a3973496c91426e4359c722e1d55",
+  "previewSecret": "4f1a6320e657959a",
+  "theme": {
+    "accent": "var(--navy)",
+    "bg": "var(--bg)",
+    "surface": "var(--white)",
+    "ink": "var(--navy)",
+    "text": "var(--text)",
+    "soft": "var(--text-muted)",
+    "accent-soft": "color-mix(in srgb, var(--navy) 9%, #ffffff)",
+    "line": "var(--border)"
+  }
+}

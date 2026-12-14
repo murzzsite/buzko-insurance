@@ -1,0 +1,32 @@
+{
+  "site": "https://murzzsite.github.io/buzko-insurance",
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "chto-delat-pri-dtp",
+      "path": "articles/chto-delat-pri-dtp.md",
+      "title": "Что делать при ДТП, чтобы не осложнить получение выплаты",
+      "description": "Спокойный порядок действий после аварии: безопасность, фото, документы, уведомление страховой и частые ошибки, из-за которых сложнее получить выплату.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/buzko-insurance/blog/preview/3789a891f857/chto-delat-pri-dtp/"
+    },
+    {
+      "slug": "kak-ne-pereplachivat-za-osago",
+      "path": "articles/kak-ne-pereplachivat-za-osago.md",
+      "title": "Как не переплачивать за ОСАГО при продлении полиса",
+      "description": "Почему полис ОСАГО у разных страховых стоит по-разному, что проверить перед продлением, от каких допуслуг можно отказаться и что прислать агенту.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/buzko-insurance/blog/preview/555b557d49b4/kak-ne-pereplachivat-za-osago/"
+    },
+    {
+      "slug": "ot-chego-zavisit-stoimost-kasko",
+      "path": "articles/ot-chego-zavisit-stoimost-kasko.md",
+      "title": "От чего зависит стоимость КАСКО и как получить расчёт",
+      "description": "Почему КАСКО на похожие машины стоит по-разному: автомобиль, водитель, покрытие, франшиза. Примеры расчёта и что прислать для точной цены.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/buzko-insurance/blog/preview/ebaa603c4b3d/ot-chego-zavisit-stoimost-kasko/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}
