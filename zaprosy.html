@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Поисковые запросы - Автополис</title>
+<meta name="description" content="Служебная страница">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.doc { max-width: 820px; margin: 0 auto; padding: 48px 20px 80px; }
+.doc h1 { font-size: clamp(27px, 5vw, 38px); margin-bottom: 18px; }
+.doc h2 { font-size: 22px; margin: 40px 0 14px; }
+.doc h3 { font-size: 17px; margin: 22px 0 8px; }
+.doc p, .doc li { margin-bottom: 10px; }
+.doc ul, .doc ol { padding-left: 22px; }
+.doc a:not(.btn) { color: var(--gold); text-decoration: underline; }
+.card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; margin: 12px 0; overflow-wrap: anywhere; }
+.card pre { white-space: pre-wrap; font: inherit; }
+.copy { margin-top: 10px; }
+.scroll { overflow-x: auto; }
+.doc table { width: 100%; border-collapse: collapse; font-size: 14.5px; background: var(--white); }
+.doc td, .doc th { border: 1px solid var(--border); padding: 9px 10px; text-align: left; vertical-align: top; }
+.pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.pics img { width: 100%; border-radius: var(--radius); border: 1px solid var(--border); }
+.doc-foot { padding: 28px 20px 90px; text-align: center; font-size: 14px; color: var(--text-muted); border-top: 1px solid var(--border); }
+</style>
+
+</head>
+<body>
+<header class="header"><div class="container header__inner">
+  <a href="index.html" class="logo"><span class="logo__main">АВТОПОЛИС</span><span class="logo__suffix"> · страхование</span></a>
+  <a class="header__phone" href="tel:+79222013736">+7 (922) 201-37-36</a>
+</div></header>
+<main class="doc">
+<h1>Запросы, по которым ищут ваших клиентов</h1><p>Взяты из подсказок Яндекса и Google 16 декабря 2026: так люди набирают запросы в строке поиска. Частоту показов подсказки не называют.</p><h2>КАСКО</h2><p>Страница на сайте: <a href="kasko.html">kasko.html</a></p><ul><li>каско екатеринбург</li><li>страхование каско екатеринбург</li><li>каско рассчитать стоимость</li><li>каско рассчитать стоимость калькулятор</li><li>стоимость каско на новый автомобиль</li><li>каско в рассрочку</li><li>каско в рассрочку на автомобиль</li><li>можно ли оформить каско в рассрочку</li></ul><h2>ОСАГО</h2><p>Страница на сайте: <a href="osago.html">osago.html</a></p><ul><li>осаго екатеринбург</li><li>осаго екатеринбург недорого</li><li>купить осаго екатеринбург</li><li>осаго для юридических лиц</li><li>осаго для юридических лиц цена</li><li>как сэкономить на осаго</li><li>как сэкономить на осаго начинающему водителю</li></ul><h2>Жильё</h2><p>Страница на сайте: <a href="nedvizhimost.html">nedvizhimost.html</a></p><ul><li>страхование квартиры екатеринбург</li><li>страхование квартиры екатеринбург стоимость</li><li>страхование дома екатеринбург</li><li>страхование недвижимости екатеринбург</li><li>страхование деревянного дома</li><li>страхование деревянного дома от пожара стоимость</li></ul><h2>Общие и статьи</h2><p>Страница на сайте: <a href="index.html">главная</a></p><ul><li>страховой агент екатеринбург</li><li>что делать при дтп если есть каско</li><li>что делать при дтп по каско</li></ul>
+</main>
+
+<script src="script.js"></script>
+<script>document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText(b.previousElementSibling.textContent).then(()=>{b.textContent='Скопировано';setTimeout(()=>b.textContent='Скопировать',2000)})}));</script>
+
+</body>
+</html>

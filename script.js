@@ -121,3 +121,26 @@
   }, { threshold: 0.4 });
   counters.forEach(el => countIO.observe(el));
 })();
+
+// Max: ссылки по номеру у мессенджера нет, поэтому копируем номер и подсказываем
+document.querySelectorAll('[data-max]').forEach(btn => btn.addEventListener('click', () => {
+  const note = btn.parentElement.querySelector('[data-max-note]');
+  const show = text => { note.textContent = text; note.hidden = false; };
+  const manual = () => show('Откройте Max и найдите меня по номеру +7 922 201-37-36.');
+  if (!navigator.clipboard) return manual();
+  navigator.clipboard.writeText('+79222013736')
+    .then(() => show('Номер скопирован. Откройте Max и найдите меня по номеру +7 922 201-37-36.'))
+    .catch(manual);
+}));
+
+(() => {
+  const box = document.querySelector('[data-cookie]');
+  if (!box) return;
+  let seen = false;
+  try { seen = localStorage.getItem('cookieOk') === '1'; } catch (e) {}
+  box.hidden = seen;
+  box.querySelector('button').addEventListener('click', () => {
+    box.hidden = true;
+    try { localStorage.setItem('cookieOk', '1'); } catch (e) {}
+  });
+})();

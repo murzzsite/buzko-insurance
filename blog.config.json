@@ -23,7 +23,9 @@
   "homeLatest": 3,
   "staticPages": [
     "/",
-    "/privacy.html"
+    "/kasko.html",
+    "/osago.html",
+    "/nedvizhimost.html"
   ],
   "indexNowKey": "6162a3973496c91426e4359c722e1d55",
   "previewSecret": "4f1a6320e657959a",

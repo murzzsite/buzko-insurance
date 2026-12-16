@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Отчёт по сайту - Автополис</title>
+<meta name="description" content="Служебная страница">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.doc { max-width: 820px; margin: 0 auto; padding: 48px 20px 80px; }
+.doc h1 { font-size: clamp(27px, 5vw, 38px); margin-bottom: 18px; }
+.doc h2 { font-size: 22px; margin: 40px 0 14px; }
+.doc h3 { font-size: 17px; margin: 22px 0 8px; }
+.doc p, .doc li { margin-bottom: 10px; }
+.doc ul, .doc ol { padding-left: 22px; }
+.doc a:not(.btn) { color: var(--gold); text-decoration: underline; }
+.card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; margin: 12px 0; overflow-wrap: anywhere; }
+.card pre { white-space: pre-wrap; font: inherit; }
+.copy { margin-top: 10px; }
+.scroll { overflow-x: auto; }
+.doc table { width: 100%; border-collapse: collapse; font-size: 14.5px; background: var(--white); }
+.doc td, .doc th { border: 1px solid var(--border); padding: 9px 10px; text-align: left; vertical-align: top; }
+.pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.pics img { width: 100%; border-radius: var(--radius); border: 1px solid var(--border); }
+.doc-foot { padding: 28px 20px 90px; text-align: center; font-size: 14px; color: var(--text-muted); border-top: 1px solid var(--border); }
+</style>
+
+</head>
+<body>
+<header class="header"><div class="container header__inner">
+  <a href="index.html" class="logo"><span class="logo__main">АВТОПОЛИС</span><span class="logo__suffix"> · страхование</span></a>
+  <a class="header__phone" href="tel:+79222013736">+7 (922) 201-37-36</a>
+</div></header>
+<main class="doc">
+<h1>Отчёт по сайту на 16 декабря</h1>
+<h2>Что сделано</h2>
+<ul>
+<li>Сайт с услугами, ценами и формой заявки, на нём ваш номер.</li>
+<li>Отдельные страницы: <a href="kasko.html">КАСКО</a>, <a href="osago.html">ОСАГО</a>, <a href="nedvizhimost.html">страхование жилья</a>.</li>
+<li>Кнопки WhatsApp и Max рядом с номером, кнопка в ваш бот.</li>
+<li>Заголовки и описания для поиска с городом, адрес офиса, разметка для Яндекса и Google, карта сайта.</li>
+<li>Собран <a href="zaprosy.html">список запросов</a>.</li>
+<li>Подготовлены <a href="cards.html">тексты для карт</a> и <a href="zapusk.html">набор для запуска бота</a>.</li>
+<li>Блог подключён, три статьи ждут вашего согласия на публикацию в боте @formsfeedback_bot.</li>
+</ul>
+<h2>Сколько людей заходит</h2>
+<p>Счётчик посещений поставлен 16 декабря, поэтому цифры будут в следующем отчёте.</p>
+<h2>Поиск</h2>
+<p>Число страниц в поиске и запросы, по которым вас показывают, видны в кабинетах Яндекс Вебмастера и Google Search Console. Сайт туда ещё не добавлен: это удобнее сделать сразу на вашем домене.</p>
+<h2>Что дальше</h2>
+<ul><li>Перенос на ваш домен, как только купите его.</li><li>Подключение сайта к Вебмастеру и Search Console.</li><li>Публикация статей по одной в неделю после вашего согласия.</li></ul>
+</main>
+
+<script src="script.js"></script>
+<script>document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText(b.previousElementSibling.textContent).then(()=>{b.textContent='Скопировано';setTimeout(()=>b.textContent='Скопировать',2000)})}));</script>
+
+</body>
+</html>

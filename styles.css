@@ -462,3 +462,21 @@ h1, h2, h3, h4 { font-family: var(--ff-head); font-weight: 700; color: var(--nav
 @media (max-width: 380px) {
   .logo__suffix { display: none; }
 }
+
+/* Кнопки связи, бот, согласие */
+.contact-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 18px 0 28px; }
+.contact-row--left { margin: 18px 0 0; }
+.contact-row__phone { width: 100%; font-family: var(--ff-head); font-weight: 800; font-size: 22px; color: var(--navy); }
+.contact-row__note { width: 100%; font-size: 14px; color: var(--text-muted); }
+.btn--wa { background: #1f7a4d; color: #fff; }
+.btn--max { background: #4a3fd1; color: #fff; }
+.botbox { margin-top: 22px; padding: 18px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--white); max-width: 440px; }
+.botbox p { font-size: 14.5px; margin-bottom: 12px; }
+.form label.consent { flex-direction: row; align-items: flex-start; gap: 10px; font-weight: 400; font-size: 13px; color: var(--text-muted); }
+.form label.consent input { width: 18px; height: 18px; flex: none; margin-top: 1px; }
+.consent a { text-decoration: underline; }
+.service__more { display: block; margin-top: 10px; font-weight: 700; font-size: 14px; color: var(--gold); text-decoration: underline; }
+.cookie { position: fixed; left: 16px; bottom: 16px; right: 96px; max-width: 520px; z-index: 95; display: flex; gap: 14px; align-items: center; padding: 14px 18px; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); font-size: 13px; color: var(--text-muted); }
+.cookie[hidden] { display: none; }
+.cookie a { text-decoration: underline; }
+@media (max-width: 560px) { .cookie { flex-direction: column; align-items: flex-start; right: 92px; } }
