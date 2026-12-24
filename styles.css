@@ -480,3 +480,14 @@ h1, h2, h3, h4 { font-family: var(--ff-head); font-weight: 700; color: var(--nav
 .cookie[hidden] { display: none; }
 .cookie a { text-decoration: underline; }
 @media (max-width: 560px) { .cookie { flex-direction: column; align-items: flex-start; right: 92px; } }
+@media (max-width: 560px) {
+  .header .logo__suffix { display: none; }
+  .header__inner { gap: 8px; }
+  .header .logo { font-size: clamp(14px, 4vw, 19px); }
+  .header__actions { gap: 7px; }
+  .header__actions .btn { padding: 10px 11px; font-size: 12px; }
+}
+@media (max-width: 560px) {
+  .form-wrap { grid-template-columns: minmax(0, 1fr); overflow-wrap: anywhere; }
+  .form-wrap > *, .form-wrap input, .form-wrap select { min-width: 0; max-width: 100%; }
+}
